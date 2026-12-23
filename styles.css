@@ -1,0 +1,131 @@
+:root {
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #86868b;
+  --line: #d2d2d7;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-font-smoothing: antialiased; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+::selection { background: #e8e8ed; color: var(--ink); }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ---- header ---- */
+
+header {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 9rem 1.5rem 5rem;
+  text-align: center;
+}
+
+h1.name {
+  font-weight: 600;
+  font-size: clamp(2.6rem, 7vw, 3.75rem);
+  line-height: 1.07;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.45em;
+}
+
+.role {
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: var(--muted);
+  letter-spacing: -0.005em;
+  margin: 0 0 1.6rem;
+}
+
+.intro {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 46ch;
+  margin: 0 auto 1.8rem;
+}
+
+.contact-line {
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.contact-line .sep {
+  color: var(--line);
+  margin: 0 0.6em;
+}
+
+/* ---- projects ---- */
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1.5rem 7rem;
+}
+
+#projects h2 {
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  margin: 0 0 0.5rem;
+}
+
+.project {
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.project:first-of-type { padding-top: 1.4rem; }
+.project:last-of-type { border-bottom: none; }
+
+.project-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.project-name {
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: -0.005em;
+}
+
+.status {
+  font-size: 0.9rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.project-desc {
+  color: var(--muted);
+  margin: 0.5rem 0 0;
+  max-width: 54ch;
+}
+
+@media (max-width: 560px) {
+  header { padding: 6rem 1.25rem 3.5rem; }
+  .intro { max-width: 32ch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+}
